@@ -10,3 +10,5 @@
 * Verify the display of products details (specs and prices).
 * Validate the functionality of the "About Us" and "Contact" sections. 
 * Evaluate the performance of the website under simulated loads of attendees users.
+* Identify possible security vulnerabilities (e.g. SQL injection, XSS).
+* Evaluate the general usability of the website.
