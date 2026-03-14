@@ -50,6 +50,7 @@ Use Case-based testing.
 `Entry Criteria:`
 * Availability of a stable version of the website.
 * Documentation of functional and non-functional requirements.
+
 `Exit Criteria:`
 * Comprehensive test report with all test results.
 * Resolution of all critical defects.
